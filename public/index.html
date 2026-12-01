@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Fit Edge Lab distribuye péptidos de grado médico a médicos y clínicas. Venta exclusiva con receta.">
+<meta name="robots" content="index,follow">
+<title>Fit Edge Lab médicos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, calm and clinical: a medical distributor's site for doctors
+   IDEA the supply chain on a lot certificate: lab to us to your clinic to your patient with prescription
+   PICTURE a wide route band in the hero with four stations and vials travelling cold
+   COLOUR brand navy #0d213f, mint #5bb597, sage ground #e5edea, white panels
+   TYPE Newsreader (serif titles, from the plan deck) + Manrope
+   LAYOUT laptop: title and CTA across the top of the navy band, route picture full width under it; phone: title, picture, CTA stacked */
+:root{color-scheme:light dark;--navy:#0d213f;--mint:#5bb597;--bg:light-dark(#e5edea,#0a1830);--panel:light-dark(#ffffff,#112748);--ink:light-dark(#0d213f,#e8efec);--soft:light-dark(#4b5b72,#a9b8c9);--line:light-dark(#c9d6d1,#24406a);--mintink:light-dark(#2f8467,#7fd1b3);--warn:light-dark(#8a5a00,#f0c46b);--warnbg:light-dark(#fff4dc,#2a2410)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip;margin:0}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:400;letter-spacing:-.02em;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:24px}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.draft{background:var(--warnbg);color:var(--warn);font-size:13px;font-weight:600;padding:8px max(5vw,16px);text-align:left}
+.draft span{font-weight:500}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--warn);background:var(--warnbg);border-radius:4px;padding:1px 7px;margin-left:6px;vertical-align:2px;white-space:nowrap}
+header.top{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;border-bottom:1px solid #1d3558}
+header.top .wrap{display:flex;align-items:center;gap:24px;padding:14px max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.04em;font-size:17px;white-space:nowrap}
+.logo b{font-weight:400;color:var(--mint)}
+nav{display:flex;gap:22px;margin-left:auto;font-size:15px;font-weight:600}
+nav a{text-decoration:none;opacity:.85}
+nav a:hover{opacity:1;color:var(--mint)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border-radius:6px;background:var(--mint);color:#0d213f;font-weight:700;text-decoration:none;border:0;font:inherit;font-weight:700;cursor:pointer;white-space:nowrap}
+.btn:hover{background:#74c7aa}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+.btn.ghost{background:transparent;color:#fff;border:1px solid #4a6286}
+.hero{background:var(--navy);color:#fff;padding-bottom:0}
+.hero .head{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:end}
+.hero h1{font-size:clamp(40px,5.4vw,68px)}
+.hero .lede{color:#c6d3e2;font-size:18px;max-width:34em}
+.hero .side{display:grid;gap:16px;justify-items:start}
+.hero .side p{color:#c6d3e2;font-size:15px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.route{margin-top:48px;position:relative}
+.route svg{display:block;width:100%;height:auto}
+.stations{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #1d3558}
+.stations div{padding:18px 18px 34px 0}
+.stations small{display:block;color:var(--mint);font-weight:700;font-size:13px}
+.stations strong{display:block;font-family:Newsreader,serif;font-weight:400;font-size:24px;line-height:1.15}
+.stations p{color:#b3c2d4;font-size:14px;margin-top:4px}
+.stations .us strong{color:var(--mint)}
+.notice{background:#0a1a33;color:#dbe6f1;font-size:14px;padding-block:14px}
+.notice .wrap{display:flex;gap:10px;align-items:center}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:40px}
+.sec-head p{color:var(--soft);font-size:17px}
+.values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.values article{background:var(--panel);padding:28px;display:grid;gap:10px;align-content:start}
+.values svg{width:40px;height:40px}
+.values p{color:var(--soft)}
+.cat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+.card .art{background:var(--navy);height:170px;position:relative}
+.card .art svg{position:absolute;inset:0;width:100%;height:100%}
+.card .body{padding:24px;display:grid;gap:12px;align-content:start}
+.card .kind{color:var(--mintink);font-weight:700;font-size:14px}
+.card dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:6px 0 0;font-size:14px;border-top:1px solid var(--line);padding-top:14px}
+.card dt{color:var(--soft)}
+.card dd{margin:0;font-weight:600}
+.rx{display:inline-flex;gap:6px;align-items:center;font-size:13px;font-weight:700;border:1px solid var(--mintink);color:var(--mintink);border-radius:20px;padding:2px 10px;justify-self:start}
+.later{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px;margin-top:20px}
+.later>div{border:1px dashed var(--line);border-radius:8px;padding:22px 24px}
+.later h3{font-size:20px;margin-bottom:8px}
+.later p{color:var(--soft);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips span{font-size:13px;font-weight:600;padding:3px 10px;border-radius:20px;background:color-mix(in srgb,var(--mint) 18%,transparent)}
+.chips.no span{background:color-mix(in srgb,#c0392b 14%,transparent);text-decoration:line-through;text-decoration-thickness:1px}
+.who{background:var(--panel)}
+.specs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
+.specs div{border-top:3px solid var(--mint);padding-top:14px}
+.specs strong{display:block;font-family:Newsreader,serif;font-weight:400;font-size:22px;line-height:1.15;margin-bottom:6px}
+.specs p{color:var(--soft);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:s}
+.steps li{list-style:none;padding:0 24px 0 0;position:relative}
+.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--navy);color:var(--mint);font-family:Newsreader,serif;font-size:24px;margin-bottom:16px;position:relative;z-index:1}
+.steps li::after{content:"";position:absolute;top:24px;left:48px;right:0;height:2px;background:var(--line)}
+.steps li:last-child::after{display:none}
+ol.steps{margin:0;padding:0}
+.steps strong{display:block;font-size:18px;margin-bottom:6px}
+.steps p{color:var(--soft);font-size:15px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:48px}
+.two>div{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:26px}
+.two h3{font-size:22px;margin-bottom:8px}
+.two p{color:var(--soft)}
+.quality{background:var(--navy);color:#fff}
+.quality .sec-head p{color:#c6d3e2}
+.qgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:#1d3558;border:1px solid #1d3558}
+.qgrid div{background:var(--navy);padding:24px 20px}
+.qgrid b{display:block;color:var(--mint);font-family:Newsreader,serif;font-weight:400;font-size:34px;line-height:1}
+.qgrid strong{display:block;margin:12px 0 6px}
+.qgrid p{color:#b3c2d4;font-size:14px}
+.refer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.refer>div{display:grid;gap:10px;align-content:start}
+.refer p{color:var(--soft)}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;font-weight:700;font-size:17px}
+.faq details p{color:var(--soft);margin-top:10px;max-width:60em}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:48px}
+.contact aside{display:grid;gap:16px;align-content:start}
+.contact aside p{color:var(--soft)}
+.contact ul{margin:0;padding-left:20px;color:var(--soft)}
+form{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px}
+.f{display:grid;gap:6px}
+.f.full{grid-column:1/-1}
+label,.lbl{font-size:14px;font-weight:700}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:10px 12px;width:100%}
+textarea{min-height:96px;resize:vertical}
+.checks{display:flex;flex-wrap:wrap;gap:8px 18px}
+.checks label,.consent{display:flex;gap:8px;align-items:center;font-weight:500;font-size:15px}
+.checks input,.consent input{width:18px;height:18px;flex:none}
+.err{color:#c0392b;font-size:14px;grid-column:1/-1}
+.ok{grid-column:1/-1;background:color-mix(in srgb,var(--mint) 16%,var(--panel));border-radius:8px;padding:22px}
+.ok strong{display:block;font-family:Newsreader,serif;font-weight:400;font-size:26px;margin-bottom:6px}
+.assume{background:var(--warnbg);color:var(--ink)}
+.assume h2{font-size:28px;margin-bottom:16px}
+.assume ol{margin:0;padding-left:22px;columns:2;column-gap:40px}
+.assume li{margin-bottom:8px;break-inside:avoid;font-size:15px}
+footer{background:#081429;color:#b3c2d4;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px}
+footer strong{color:#fff;display:block;margin-bottom:8px}
+footer .legal{grid-column:1/-1;border-top:1px solid #1d3558;padding-top:18px;font-size:13px}
+@media(max-width:900px){nav{display:none}.hero .head,.sec-head,.contact,.refer{grid-template-columns:minmax(0,1fr);gap:20px}.values,.cat{grid-template-columns:repeat(2,minmax(0,1fr))}.specs,.qgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}.steps li:nth-child(2)::after{display:none}.later{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.values,.cat,.two,form,.specs,.qgrid,.steps{grid-template-columns:minmax(0,1fr)}.steps li::after{display:none}.stations{grid-template-columns:repeat(2,minmax(0,1fr))}.stations div{padding-bottom:18px}.assume ol{columns:1}header.top .btn{padding:0 14px;font-size:14px}.route{margin-top:28px}}
+@media(prefers-reduced-motion:reduce){.travel{display:none}}
+</style>
+</head>
+<body>
+
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Fit Edge Lab, inicio">
+      <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 35 11.5v17L20 37 5 28.5v-17Z" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><path d="M20 3 35 11.5v9" fill="none" stroke="#5bb597" stroke-width="2.6" stroke-linejoin="round"/><path d="M14 27 25 13" stroke="#fff" stroke-width="2.2"/><circle cx="14" cy="27" r="2.6" fill="#fff"/><circle cx="25" cy="13" r="2.6" fill="#5bb597"/></svg>
+      FIT EDGE <b>LAB</b>
+    </a>
+    <nav aria-label="Secciones">
+      <a href="#propuesta">Propuesta</a><a href="#catalogo">Catálogo</a><a href="#como">Cómo trabajamos</a><a href="#calidad">Calidad</a><a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="btn" href="#contacto">Soy médico</a>
+  </div>
+</header>
+
+<section class="band hero" id="inicio">
+  <div class="wrap">
+    <div class="head">
+      <div style="display:grid;gap:20px">
+        <h1>Péptidos de grado médico, del laboratorio a tu consulta.</h1>
+        <p class="lede">Distribuimos semaglutida, tirzepatida y GHK-Cu con registro sanitario y certificado por lote. Solo a médicos con cédula y a sus pacientes con receta.</p>
+      </div>
+      <div class="side">
+        <p>Longevity &amp; Performance. Ciencia para vivir mejor y rendir más, de la mano de tu médico.</p>
+        <div class="ctas"><a class="btn" href="#contacto">Solicitar lista para médicos</a><a class="btn ghost" href="#como">Cómo trabajamos</a></div>
+      </div>
+    </div>
+
+    <div class="route" aria-hidden="true">
+      <svg viewBox="0 0 1200 200" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <linearGradient id="glass" x1="0" x2="1"><stop offset="0" stop-color="#e9f2f7"/><stop offset="1" stop-color="#b9cbd9"/></linearGradient>
+          <g id="vial"><rect x="-9" y="-30" width="18" height="8" rx="2" fill="#5bb597"/><rect x="-7" y="-23" width="14" height="5" fill="#9fb2c4"/><rect x="-12" y="-18" width="24" height="40" rx="5" fill="url(#glass)"/><rect x="-12" y="-6" width="24" height="16" fill="#fff"/><rect x="-8" y="-2" width="16" height="2" fill="#0d213f"/><rect x="-8" y="3" width="10" height="2" fill="#5bb597"/></g>
+        </defs>
+        <path d="M150 120 H1050" stroke="#2a4670" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+        <!-- Laboratorio -->
+        <g transform="translate(150 120)">
+          <ellipse cx="0" cy="58" rx="70" ry="8" fill="#081429"/>
+          <rect x="-58" y="-36" width="116" height="92" rx="4" fill="#1a3358"/>
+          <rect x="-58" y="-36" width="116" height="14" fill="#23406b"/>
+          <path d="M-22 -80 h18 v28 l20 46 h-58 l20 -46Z" fill="#e9f2f7" transform="translate(4 30) scale(.8)"/>
+          <path d="M-36 4 h46 l-6 14 h-34Z" fill="#5bb597" opacity=".9" transform="translate(4 0)"/>
+          <rect x="22" y="-8" width="26" height="40" rx="3" fill="#0d213f"/><rect x="26" y="-2" width="18" height="3" fill="#5bb597"/><rect x="26" y="5" width="12" height="3" fill="#6f86a3"/><rect x="26" y="12" width="15" height="3" fill="#6f86a3"/>
+        </g>
+        <!-- Fit Edge Lab -->
+        <g transform="translate(450 120)">
+          <ellipse cx="0" cy="58" rx="70" ry="8" fill="#081429"/>
+          <path d="M0 -62 54 -31v62L0 62-54 31v-62Z" fill="#12294d" stroke="#5bb597" stroke-width="3"/>
+          <g transform="translate(-16 8)"><use href="#vial"/></g><g transform="translate(16 8)"><use href="#vial"/></g>
+          <g stroke="#9fe0c8" stroke-width="2.4" stroke-linecap="round" transform="translate(0 -40)"><path d="M0 -10v20M-9 -5l18 10M-9 5l18-10"/></g>
+        </g>
+        <!-- Clínica -->
+        <g transform="translate(750 120)">
+          <ellipse cx="0" cy="58" rx="70" ry="8" fill="#081429"/>
+          <rect x="-60" y="-30" width="120" height="86" rx="4" fill="#e9f2f7"/>
+          <path d="M-68 -30 0 -66 68 -30Z" fill="#c9d8e3"/>
+          <rect x="-12" y="-20" width="24" height="24" rx="3" fill="#5bb597"/><path d="M0 -15v14M-7 -8h14" stroke="#fff" stroke-width="4"/>
+          <rect x="-44" y="14" width="24" height="22" fill="#9fb2c4"/><rect x="20" y="14" width="24" height="22" fill="#9fb2c4"/><rect x="-10" y="20" width="20" height="36" fill="#0d213f"/>
+        </g>
+        <!-- Paciente con receta -->
+        <g transform="translate(1050 120)">
+          <ellipse cx="0" cy="58" rx="70" ry="8" fill="#081429"/>
+          <circle cx="-18" cy="-34" r="18" fill="#e9f2f7"/>
+          <path d="M-52 56 v-30 a34 30 0 0 1 68 0 v30Z" fill="#5bb597"/>
+          <g transform="translate(26 -6) rotate(8)"><rect x="-20" y="-28" width="44" height="58" rx="3" fill="#fff"/><text x="-13" y="-6" font-family="Newsreader,serif" font-size="20" fill="#0d213f">Rx</text><rect x="-13" y="4" width="30" height="3" fill="#9fb2c4"/><rect x="-13" y="11" width="22" height="3" fill="#9fb2c4"/><path d="M-12 21 q8 -8 14 0 t14 0" stroke="#0d213f" stroke-width="1.6" fill="none"/></g>
+        </g>
+        <g class="travel"><use href="#vial" y="112"><animateMotion dur="7s" repeatCount="indefinite" path="M240 0 H960" keyTimes="0;1" calcMode="linear"/></use></g>
+      </svg>
+      <div class="stations">
+        <div><small>Origen</small><strong>Laboratorio</strong><p>Proveedor con registro sanitario y certificado de análisis por lote.</p></div>
+        <div class="us"><small>Nosotros</small><strong>Fit Edge Lab</strong><p>Almacén con cadena de frío y trazabilidad de cada vial.</p></div>
+        <div><small>Tu clínica</small><strong>Precio distribuidor</strong><p>Compras para aplicar en consulta o para tus programas.</p></div>
+        <div><small>Tu paciente</small><strong>Con tu receta</strong><p>Compra directo, sin que tú manejes inventario.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="band notice" style="padding-block:14px"><div class="wrap"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="#5bb597" stroke-width="2"/><path d="M10 5v6M10 14v1" stroke="#5bb597" stroke-width="2.2" stroke-linecap="round"/></svg><p>Información dirigida a profesionales de la salud. No vendemos al público ni sin receta médica.</p></div></div>
+
+<section class="band" id="propuesta">
+  <div class="wrap">
+    <div class="sec-head"><h2>Un proveedor formal para lo que tus pacientes ya te piden.</h2><p>Control de peso, recuperación, longevidad y estética ya están en tu consulta. Nosotros ponemos el producto con papeles en regla, la logística en frío y el respaldo técnico.</p></div>
+    <div class="values">
+      <article><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="8" y="5" width="24" height="30" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M13 14h14M13 20h14M13 26h8" stroke="#5bb597" stroke-width="2.4"/></svg><h3>Registro y certificado por lote</h3><p>Cada lote llega con su certificado de análisis. Trabajamos solo con proveedores con registro sanitario.</p></article>
+      <article><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4v32M6 12l28 16M6 28l28-16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="5" fill="#5bb597"/></svg><h3>Cadena de frío y trazabilidad</h3><p>Almacenamos y entregamos en frío. Sabes de qué lote viene cada vial que aplicas o recetas.</p></article>
+      <article><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30 16 20l6 6 12-14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><circle cx="34" cy="12" r="3.5" fill="#5bb597"/></svg><h3>Precio distribuidor para clínicas</h3><p>Compras directo a nosotros, con margen para tu práctica. La lista se comparte al validar tu cédula.</p></article>
+      <article><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="9" width="28" height="22" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M6 15h28" stroke="#5bb597" stroke-width="2.4"/><path d="M14 22h12" stroke="currentColor" stroke-width="2.4"/></svg><h3>Kit clínico</h3><p>Fichas técnicas, guía de almacenamiento y material para explicar el tratamiento a tus pacientes.</p></article>
+      <article><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="15" cy="14" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M4 34c1-7 6-11 11-11s10 4 11 11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M27 15h9M31.5 10.5v9" stroke="#5bb597" stroke-width="2.4"/></svg><h3>Tu paciente compra con tu receta</h3><p>Si no quieres manejar inventario, tu paciente nos compra directo presentando tu receta.</p></article>
+      <article><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 30V10l12-6 12 6v20l-12 6Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M14 20l4 4 8-8" stroke="#5bb597" stroke-width="2.6" fill="none"/></svg><h3>Un catálogo con criterio</h3><p>Solo lo que tiene ruta sanitaria clara. Lo que no está aprobado o tiene riesgo documentado no entra.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="catalogo" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2>Catálogo de arranque</h2><p>Tres productos para empezar, todos con venta exclusiva con receta. Precios y fichas técnicas completas disponibles para médicos registrados.</p></div>
+    <div class="cat" id="cards"></div>
+    <div class="later">
+      <div><h3>En evaluación regulatoria</h3><p>Entran al catálogo solo cuando su ruta sanitaria esté resuelta y tengamos proveedor con registro.</p><div class="chips"><span>BPC-157</span><span>TB-500</span><span>CJC-1295</span><span>KPV</span><span>MOTS-c</span><span>Epitalón</span><span>Folistatina</span><span>Retatrutida</span></div></div>
+      <div><h3>Lo que no vendemos</h3><p>Sin aprobación, con riesgo documentado o fuera de nuestro modelo.</p><div class="chips no"><span>Esteroides anabólicos</span><span>GW501516</span><span>Melanotan II</span><span>HGH</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band who">
+  <div class="wrap">
+    <div class="sec-head"><h2>Para quién</h2><p>Trabajamos con especialistas que ya atienden estos casos en consulta, empezando en Guadalajara.</p></div>
+    <div class="specs">
+      <div><strong>Endocrinología</strong><p>Control de peso y metabolismo con GLP-1.</p></div>
+      <div><strong>Nutriología clínica</strong><p>Programas de control de peso, junto con el médico que prescribe.</p></div>
+      <div><strong>Medicina deportiva</strong><p>Rendimiento y recuperación de pacientes activos.</p></div>
+      <div><strong>Longevidad</strong><p>Protocolos de medicina preventiva y envejecimiento saludable.</p></div>
+      <div><strong>Dermatología estética</strong><p>Regeneración de piel con GHK-Cu.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="como">
+  <div class="wrap">
+    <div class="sec-head"><h2>Cómo trabajar con nosotros</h2><p>De tu registro a tu primer pedido en cuatro pasos. Un asesor te acompaña en cada uno.</p></div>
+    <ol class="steps">
+      <li><strong>Regístrate</strong><p>Déjanos tus datos y tu cédula profesional en el formulario.</p></li>
+      <li><strong>Validamos tu cédula</strong><p>Te enviamos la lista de precios para médicos y las fichas técnicas.</p></li>
+      <li><strong>Haces tu pedido</strong><p>Por WhatsApp o con tu asesor. Entregamos en frío con certificado del lote.</p></li>
+      <li><strong>Damos seguimiento</strong><p>Reposición mensual y soporte para ti y tu equipo.</p></li>
+    </ol>
+    <div class="two">
+      <div><h3>Compra para tu clínica</h3><p>Compras a precio distribuidor para aplicar en consulta o en tus programas de control de peso, recuperación o estética.</p></div>
+      <div><h3>Tu paciente compra con tu receta</h3><p>Tú recetas y tu paciente compra directo con nosotros. Recibe su producto con la misma trazabilidad y tú no manejas inventario.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band quality" id="calidad">
+  <div class="wrap">
+    <div class="sec-head"><h2>Primero los permisos, después la venta.</h2><p>Así se ve nuestra ruta sanitaria. Cada paso está pensado para que recetes con tranquilidad.</p></div>
+    <div class="qgrid">
+      <div><b>1</b><strong>Licencia de distribuidora</strong><p>Alta como distribuidora de insumos para la salud.</p></div>
+      <div><b>2</b><strong>Responsable sanitario</strong><p>Profesional titulado que responde ante COFEPRIS.</p></div>
+      <div><b>3</b><strong>Proveedor validado</strong><p>Registro sanitario y certificado de análisis por lote.</p></div>
+      <div><b>4</b><strong>Venta con receta</strong><p>Solo a médicos con cédula y a sus pacientes con receta.</p></div>
+      <div><b>5</b><strong>Almacén en frío</strong><p>Cadena de frío y trazabilidad de cada vial vendido.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap refer">
+    <div><h2>¿Eres nutriólogo?</h2><p>Trabajamos contigo en programas de control de peso, siempre junto con un médico que prescribe. Si ya colaboras con uno, regístrense juntos.</p></div>
+    <div><h2>¿Entrenador o creador de contenido?</h2><p>Tenemos un programa de referidos: nos ayudas a conectar a tu comunidad con médicos de nuestra red. No vendes producto; la decisión siempre es del médico.</p></div>
+  </div>
+</section>
+
+<section class="band faq who" id="preguntas">
+  <div class="wrap">
+    <h2 style="margin-bottom:16px">Preguntas frecuentes</h2>
+    <details><summary>¿Venden al público?</summary><p>No. Vendemos a médicos con cédula profesional y a sus pacientes cuando presentan receta. No hacemos publicidad al consumidor.</p></details>
+    <details><summary>¿Por qué no publican precios?</summary><p>Son productos de venta con receta. La lista de precios para médicos se comparte después de validar tu cédula.</p></details>
+    <details><summary>¿En qué ciudades entregan?</summary><p>Empezamos en Guadalajara y zona metropolitana. CDMX y Monterrey son las siguientes plazas.</p></details>
+    <details><summary>¿Cómo garantizan la calidad?</summary><p>Proveedores con registro sanitario, certificado de análisis por lote, almacén con cadena de frío y registro de a quién se entregó cada vial.</p></details>
+    <details><summary>¿Hay pedido mínimo?</summary><p>Lo definimos contigo según tu volumen de pacientes.</p></details>
+  </div>
+</section>
+
+<section class="band" id="contacto">
+  <div class="wrap contact">
+    <aside>
+      <h2>Regístrate como médico</h2>
+      <p>Déjanos tus datos y un asesor te contacta para validar tu cédula, compartirte la lista de precios y agendar una visita a tu consultorio.</p>
+      <ul><li>Lista de precios para clínicas</li><li>Fichas técnicas y certificado de análisis</li><li>Visita o videollamada con un asesor</li></ul>
+      <p style="font-size:14px">También por correo: contacto@fitedgelab.mx</p>
+    </aside>
+    <form id="lead" novalidate>
+      <div class="f"><label for="nombre">Nombre completo</label><input id="nombre" autocomplete="name" required></div>
+      <div class="f"><label for="esp">Especialidad</label><select id="esp" required><option value="">Elige una</option><option>Endocrinología</option><option>Medicina deportiva</option><option>Medicina de longevidad</option><option>Dermatología estética</option><option>Nutriología clínica</option><option>Medicina general</option><option>Otra</option></select></div>
+      <div class="f"><label for="cedula">Cédula profesional</label><input id="cedula" inputmode="numeric" required></div>
+      <div class="f"><label for="ciudad">Ciudad</label><select id="ciudad" required><option value="">Elige una</option><option>Guadalajara y zona metropolitana</option><option>Ciudad de México</option><option>Monterrey</option><option>Otra</option></select></div>
+      <div class="f"><label for="clinica">Clínica o consultorio</label><input id="clinica" autocomplete="organization"></div>
+      <div class="f"><label for="tel">WhatsApp</label><input id="tel" type="tel" autocomplete="tel" required></div>
+      <div class="f full"><label for="email">Correo</label><input id="email" type="email" autocomplete="email" required></div>
+      <div class="f full"><span class="lbl">Me interesa</span><div class="checks"><label><input type="checkbox" name="p" value="Semaglutida">Semaglutida</label><label><input type="checkbox" name="p" value="Tirzepatida">Tirzepatida</label><label><input type="checkbox" name="p" value="GHK-Cu">GHK-Cu</label><label><input type="checkbox" name="p" value="Futuros">Catálogo futuro</label></div></div>
+      <div class="f full"><label for="msg">Comentarios</label><textarea id="msg" placeholder="Cuántos pacientes atiendes al mes con estos tratamientos, dudas, horario para llamarte."></textarea></div>
+      <label class="consent full f" style="grid-column:1/-1;display:flex"><input type="checkbox" id="soy" required>Confirmo que soy profesional de la salud y acepto el aviso de privacidad.</label>
+      <p class="err" id="err" hidden></p>
+      <div class="full" style="grid-column:1/-1"><button class="btn" type="submit">Enviar registro</button></div>
+    </form>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:40px">
+  <div class="wrap">
+    <div><a class="logo" href="#inicio" style="color:#fff">FIT EDGE <b>LAB</b></a><p style="margin-top:10px">Longevity &amp; Performance. Distribuidora de péptidos de grado médico para el canal médico.</p></div>
+    <div><strong>Sitio</strong><a href="#catalogo">Catálogo</a><br><a href="#como">Cómo trabajamos</a><br><a href="#calidad">Calidad</a></div>
+    <div><strong>Contacto</strong>Guadalajara, Jalisco<br>contacto@fitedgelab.mx</div>
+    <div><strong>Legal</strong>Aviso de privacidad<br>Términos de uso</div>
+    <p class="legal">Venta exclusiva a profesionales de la salud y a pacientes con receta médica. Este sitio no sustituye la consulta médica. © 2026 Fit Edge Lab.</p>
+  </div>
+</footer>
+
+<script>
+{
+const CONTACT='contacto@fitedgelab.mx';
+const P=[
+ {n:'Semaglutida',k:'Agonista del receptor GLP-1',u:'Control de peso y metabolismo',pres:'Vial 5 mg / 2 ml',c:'#5bb597'},
+ {n:'Tirzepatida',k:'Agonista dual GIP / GLP-1',u:'Control de peso y metabolismo',pres:'Vial 5 mg / 2 ml',c:'#8fd3ff'},
+ {n:'GHK-Cu',k:'Péptido de cobre',u:'Dermatología estética y regeneración de piel',pres:'Vial 50 mg',c:'#e3a77a'}
+];
+const vial=c=>`<svg viewBox="0 0 300 170" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M150 18 214 55v74l-64 37-64-37V55Z" fill="none" stroke="#1d3a63" stroke-width="2"/><ellipse cx="150" cy="150" rx="46" ry="6" fill="#081429"/><rect x="134" y="34" width="32" height="14" rx="3" fill="${c}"/><rect x="138" y="47" width="24" height="9" fill="#9fb2c4"/><rect x="126" y="55" width="48" height="94" rx="9" fill="#e9f2f7"/><rect x="126" y="55" width="10" height="94" rx="5" fill="#fff" opacity=".7"/><rect x="126" y="82" width="48" height="38" fill="#fff"/><rect x="133" y="90" width="34" height="4" fill="#0d213f"/><rect x="133" y="99" width="22" height="4" fill="${c}"/><rect x="133" y="108" width="28" height="3" fill="#9fb2c4"/></svg>`;
+document.getElementById('cards').innerHTML=P.map(p=>`<article class="card"><div class="art">${vial(p.c)}</div><div class="body"><span class="kind">${p.k}</span><h3>${p.n}</h3><p style="color:var(--soft)">${p.u}</p><span class="rx">Rx Venta con receta</span><dl><dt>Presentación</dt><dd>${p.pres}</dd><dt>Ficha técnica</dt><dd>Para médicos registrados</dd><dt>Almacenamiento</dt><dd>Refrigeración, 2 a 8 °C</dd></dl></div></article>`).join('');
+const f=document.getElementById('lead'),err=document.getElementById('err');
+f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const req=[...f.querySelectorAll('[required]')];
+  const bad=req.filter(el=>el.type==='checkbox'?!el.checked:!el.value.trim());
+  const em=document.getElementById('email');
+  if(em.value&&!/^\S+@\S+\.\S+$/.test(em.value))bad.push(em);
+  req.forEach(el=>el.removeAttribute('aria-invalid'));
+  if(bad.length){bad.forEach(el=>el.setAttribute('aria-invalid','true'));err.textContent='Revisa los campos obligatorios: '+[...new Set(bad.map(el=>el.id==='soy'?'confirmación de profesional de la salud':(f.querySelector('label[for='+el.id+']')||{}).textContent))].join(', ')+'.';err.hidden=false;bad[0].focus();return}
+  err.hidden=true;
+  const v=id=>document.getElementById(id).value.trim();
+  const prods=[...f.querySelectorAll('input[name=p]:checked')].map(x=>x.value).join(', ')||'Sin especificar';
+  const body=`Nombre: ${v('nombre')}\nEspecialidad: ${v('esp')}\nCédula: ${v('cedula')}\nCiudad: ${v('ciudad')}\nClínica: ${v('clinica')}\nWhatsApp: ${v('tel')}\nCorreo: ${v('email')}\nInterés: ${prods}\n\n${v('msg')}`;
+  location.href='mailto:'+CONTACT+'?subject='+encodeURIComponent('Registro de médico: '+v('nombre'))+'&body='+encodeURIComponent(body);
+  const box=document.createElement('div');box.className='ok';box.setAttribute('role','status');
+  const s=document.createElement('strong');s.textContent='Gracias, '+v('nombre').split(' ')[0]+'.';
+  const t=document.createElement('p');t.textContent='Se abrió tu correo con tus datos listos. Envíalo y un asesor te contactará. Si no se abrió, escríbenos a '+CONTACT+'.';
+  box.append(s,t);f.replaceChildren(box);box.scrollIntoView({block:'center'});
+});
+}
+</script>
+
+</body>
+</html>
