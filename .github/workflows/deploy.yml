@@ -11,6 +11,13 @@ jobs:
       deployments: write
     steps:
       - uses: actions/checkout@v4
+      - name: Crear proyecto de Pages si no existe
+        uses: cloudflare/wrangler-action@v3
+        continue-on-error: true
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages project create fitedgelab --production-branch=main
       - name: Publicar en Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
         with:
